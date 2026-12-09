@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: spanish-interview-moonshot
+expected_outcome: |
+  Proposes bold, concrete approaches beyond the usual advice, starts with a cheap reversible test in the first week, and avoids risky irreversible suggestions.

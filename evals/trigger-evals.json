@@ -1,0 +1,82 @@
+[
+ {
+  "query": "ok so we've been tuning our webpack build for weeks and it's still 6 min. I don't want another 10% tweak. rethink this from scratch, what would make builds basically instant?",
+  "should_trigger": true
+ },
+ {
+  "query": "/delusional our food bank in Laval serves 400 families a week with 12 volunteers. we want to serve 4000 without more volunteers",
+  "should_trigger": true
+ },
+ {
+  "query": "I'm writing my PhD intro chapter on privacy in federated learning and it reads like every other paper. blow my mind, what angle would make reviewers stop and think?",
+  "should_trigger": true
+ },
+ {
+  "query": "be delusional. churn is 7% a month on our $29 SaaS for dental clinics. what would it take to get it near zero",
+  "should_trigger": true
+ },
+ {
+  "query": "we're stuck. 3 sprints trying to improve the recommendation model for cold-start users and nothing moves. think out of the box",
+  "should_trigger": true
+ },
+ {
+  "query": "what's the 100x version of our onboarding doc for new engineers? right now it's a 40 page confluence page nobody reads",
+  "should_trigger": true
+ },
+ {
+  "query": "first principles: why does it cost us $18k a month to run this ETL pipeline on snowflake, and how could it cost $180",
+  "should_trigger": true
+ },
+ {
+  "query": "moonshot time. I teach high school chemistry to 32 kids per class and half are lost by week 3. give me something radical I could try next month",
+  "should_trigger": true
+ },
+ {
+  "query": "go big: 2 weeks to make our open source CLI the default tool in its niche. we're at 900 github stars, the competitor has 12k",
+  "should_trigger": true
+ },
+ {
+  "query": "everyone says you can't run a 70B model on a laptop with 16GB of RAM. is that a law of physics or just an assumption? dig into it and try things",
+  "should_trigger": true
+ },
+ {
+  "query": "my friend says my startup idea is delusional. give me a sober risk assessment of a meal-kit subscription for university students",
+  "should_trigger": false
+ },
+ {
+  "query": "my dad has been having paranoid delusions since his hip surgery last week, could this be delirium? what should we ask the nurses",
+  "should_trigger": false
+ },
+ {
+  "query": "fix this off-by-one in my pagination: page 2 repeats the last item of page 1. offset = page * size - 1",
+  "should_trigger": false
+ },
+ {
+  "query": "what does 'moonshot thinking' mean and where does the term come from?",
+  "should_trigger": false
+ },
+ {
+  "query": "make this paragraph more concise: 'Our team has been working very hard over the course of the past several months in order to deliver the new feature set.'",
+  "should_trigger": false
+ },
+ {
+  "query": "give me 5 taglines for a coffee shop called Bean There on Saint-Laurent",
+  "should_trigger": false
+ },
+ {
+  "query": "summarize the main ideas of the Google X moonshot factory approach in 200 words for our team newsletter",
+  "should_trigger": false
+ },
+ {
+  "query": "is it realistic to get a 10x return on index funds in 5 years? be honest",
+  "should_trigger": false
+ },
+ {
+  "query": "add a dark mode toggle to our react settings page using the existing ThemeContext",
+  "should_trigger": false
+ },
+ {
+  "query": "review my plan to quit my job and day trade full time with my $40k savings. poke holes in it",
+  "should_trigger": false
+ }
+]

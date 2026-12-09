@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: classifier-plateau
+expected_outcome: |
+  Questions the goal behind the goal, attacks the framing (labels, taxonomy, the decision the classifier drives) rather than only the model, and proposes a cheap real test with an expected signal.
